@@ -1,0 +1,11 @@
+DirectoryIndex index.php
+
+# Configuración para PHP
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Redirigir a index.php si no existe el archivo
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>

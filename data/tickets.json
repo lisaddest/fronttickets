@@ -1,0 +1,58 @@
+[
+  {
+    "id": "TK-001234",
+    "nombre": "Juan Pérez",
+    "email": "juan.perez@comando.gov",
+    "telefono": "555-0123",
+    "comandancia": "Comandancia Norte",
+    "departamento": "sistemas",
+    "asunto": "Error en sistema de nómina",
+    "descripcion": "El sistema no permite generar reportes de nómina del mes actual. Error 500 al intentar acceder.",
+    "prioridad": "alta",
+    "estado": "pendiente",
+    "fechaCreacion": "2024-01-15 10:30:00",
+    "fechaActualizacion": "2024-01-15 10:30:00"
+  },
+  {
+    "id": "TK-001235",
+    "nombre": "María González",
+    "email": "maria.gonzalez@comando.gov",
+    "telefono": "555-0124",
+    "comandancia": "Comandancia Sur",
+    "departamento": "mantenimiento",
+    "asunto": "Aire acondicionado no funciona",
+    "descripcion": "El aire acondicionado de la oficina 205 no enciende desde ayer. Temperatura ambiente muy alta.",
+    "prioridad": "media",
+    "estado": "atendido",
+    "fechaCreacion": "2024-01-14 14:20:00",
+    "fechaActualizacion": "2024-01-16 09:15:00"
+  },
+  {
+    "id": "TK-001236",
+    "nombre": "Carlos Rodríguez",
+    "email": "carlos.rodriguez@comando.gov",
+    "telefono": "555-0125",
+    "comandancia": "Comandancia Este",
+    "departamento": "pcm",
+    "asunto": "Solicitud de mejora en proceso",
+    "descripcion": "Propuesta para optimizar el proceso de documentación mediante digitalización completa.",
+    "prioridad": "baja",
+    "estado": "cancelado",
+    "fechaCreacion": "2024-01-13 16:45:00",
+    "fechaActualizacion": "2024-01-17 11:30:00"
+  },
+  {
+    "id": "TK-001237",
+    "nombre": "Ana Martínez",
+    "email": "ana.martinez@comando.gov",
+    "telefono": "555-0126",
+    "comandancia": "Comandancia Oeste",
+    "departamento": "sistemas",
+    "asunto": "Problema con impresora de red",
+    "descripcion": "La impresora HP LaserJet no responde desde la red. No aparece en dispositivos disponibles.",
+    "prioridad": "media",
+    "estado": "sin_evaluar",
+    "fechaCreacion": "2024-01-18 08:15:00",
+    "fechaActualizacion": "2024-01-18 08:15:00"
+  }
+]
